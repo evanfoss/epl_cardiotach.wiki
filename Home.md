@@ -8,7 +8,7 @@ The original EPL Cardiotach was designed by IJS and CTG. 4 units were built in w
 <br />
 <h2>Circuit Operation:</h2>
 <br />
-<img alt="main schematic for Cardiotach" src="https://github.com/evanfoss/epl_cardiotach/schematic/cardiotach-v3_2.sch.png" width="100%" />
+<img alt="main schematic for Cardiotach" src="https://raw.githubusercontent.com/evanfoss/epl_cardiotach/master/schematic/cardiotach-v3_2.sch.png" width="100%" />
 <img alt="schematic for Power Connectors" src="https://github.com/evanfoss/epl_cardiotach/schematic/power.sch.png" width="100%" />
 <img alt="schematic for hidden-magic" src="https://forge.abcd.harvard.edu/gf/project/epl_cardiotach/scmgit/?p=epl_cardiotach;a=blob_plain;f=schematic/hidden-magic.sch.png;hb=bb572014fdbb9e5639cefe4ee73dc61c7166882e" width="100%" />
 <br />
