@@ -9,7 +9,7 @@ The original EPL Cardiotach was designed by IJS and CTG. 4 units were built in w
 <h2>Circuit Operation:</h2>
 <br />
 <img alt="main schematic for Cardiotach" src="https://github.com/evanfoss/epl_cardiotach/schematic/cardiotach-v3_2.sch.png" width="100%" />
-<img alt="schematic for Power Connectors" src="https://forge.abcd.harvard.edu/gf/project/epl_cardiotach/scmgit/?p=epl_cardiotach;a=blob_plain;f=schematic/power.png;hb=47793e5e4b48feaa944b3a1c3bd4f6a15f14c493" width="100%" />
+<img alt="schematic for Power Connectors" src="https://github.com/evanfoss/epl_cardiotach/schematic/power.sch.png" width="100%" />
 <img alt="schematic for hidden-magic" src="https://forge.abcd.harvard.edu/gf/project/epl_cardiotach/scmgit/?p=epl_cardiotach;a=blob_plain;f=schematic/hidden-magic.sch.png;hb=bb572014fdbb9e5639cefe4ee73dc61c7166882e" width="100%" />
 <br />
 The device is meant to take a signal from the same amplifier used for recording ABR (Auditory Brainstem Response). The cardiotach includes a switch S1 on the input that can reverse the polarity if necessary. This is followed by the potentiometer R39 that is for user adjustment of input sensitivity. The signal then travels through two capacitors C12 and C13 to block DC current and into a low pass filter and an instrumentation amplifier U6. U6 is configured for a gain of 1000. In earlier versions U6 was an AD524 - for price reasons we moved to the INA129. The higher gain precision is not required for this stage. The signal is then fed into a peak detector built around comparator U3. 
