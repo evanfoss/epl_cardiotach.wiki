@@ -25,7 +25,7 @@ Unlike other EPL hardware this project requires +5V in a configuration where it 
 <h2>Construction:</h2>
 <br />
 It is possible to build this device in wirewrap as it had previously been done. We wanted a PCB as I said earlier to save time constructing the cardiotachs and to make them easier to service.
-<img width="100%" alt="Image of the PCB layout" src="https://forge.abcd.harvard.edu/gf/project/epl_cardiotach/scmgit/?p=epl_cardiotach;a=blob_plain;f=schematic/cardiotach-v3_2.gerbv.png;hb=HEAD" /><br />
+<img width="100%" alt="Image of the PCB layout" src="https://raw.githubusercontent.com/evanfoss/epl_cardiotach/master/schematic/cardiotach-v3_2.pcb-photo.png" /><br />
 <img width="100%" alt="Image of the PCB rendering" src="https://forge.abcd.harvard.edu/gf/project/epl_cardiotach/scmgit/?p=epl_cardiotach;a=blob_plain;f=schematic/cardiotach-v3_2.pcb-photo.png;hb=HEAD" /><br />
 Initially I made a few minor mistakes in the PCB footprint selection but in the current release I am confident I have fixed those issues.
 <br />
